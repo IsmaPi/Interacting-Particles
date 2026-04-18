@@ -80,10 +80,10 @@ writes into `results/` are:
 
 | File | Contents |
 |---|---|
-| `msd_vs_t.png` | Log-log MSD per $\phi$ with a dashed $4 D_0 t$ reference line |
-| `Deff_vs_phi.png` | The diffusion ratio $D_\mathrm{eff}/D_0$ plotted against $\phi$ |
+| `msd_vs_t.png` | Log-log MSD per φ with a dashed 4·D₀·t reference line |
+| `Deff_vs_phi.png` | The diffusion ratio D_eff / D₀ plotted against φ |
 | `snapshots.png` | Wrapped particle configurations at the dilute and dense extremes |
-| `summary.txt` | One line per $\phi$ with `phi, L, D_eff/D0, intercept, wallclock_s` |
+| `summary.txt` | One line per φ with `phi, L, D_eff/D0, intercept, wallclock_s` |
 | `msd_data.npz` | Raw arrays `phis`, `t`, `msd_per_phi`, `Deff_per_phi` |
 
 The repository also keeps `results_N100/` and `results_N1000/` from the
