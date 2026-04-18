@@ -1,0 +1,13 @@
+name: interacting-particles
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pytorch
+  - cuda-nvcc
+  - torch-geometric
+  - numpy
+  - matplotlib
+  - pip
+  - pip:
+      - torchmd-net
